@@ -5,7 +5,7 @@
 **College:** GNDEC, Ludhiana  
 **Daily Diary Duration:** June 10, 2026 – August 10, 2026  
 **Internship Certificate Homework/Projects Submission:** Up to August 15, 2026  
-**IIT Jammu Internship Final Report Projects (Project 1 & Project 2):** August 1 – October 1, 2026 (**Completed & Report Submitted to IIT Jammu**)  
+**IIT Jammu Internship Final Report Projects:** August 1 – October 1, 2026 (**Completed & Report Submitted to IIT Jammu**)  
 **Final / Last Deadline:** October 1, 2026  
 
 ---
